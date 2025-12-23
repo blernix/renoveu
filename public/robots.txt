@@ -1,0 +1,7 @@
+# robots.txt for renoveu.fr
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://renoveu.fr/sitemap.xml
